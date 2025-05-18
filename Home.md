@@ -6,7 +6,7 @@ A quick reference for common commands in your projects (Puzzlebot, RPLIDAR, came
 
 ---
 
-📦 Create a new ROS 2 Python package
+## 📦 Create a new ROS 2 Python package
 
 Creates a new Python-based ROS 2 package with a node scaffolded.
 
@@ -15,7 +15,7 @@ ros2 pkg create --build-type ament_python --license Apache-2.0 --node-name my_no
 ```
 ---
 
-🧱 Build a specific package
+## 🧱 Build a specific package
 
 Builds only the selected package (faster for big workspaces).
 
@@ -24,7 +24,7 @@ colcon build --packages-select package_name
 ```
 ---
 
-✅ Source the install workspace
+## ✅ Source the install workspace
 
 Allows you to use built packages (needed before running nodes).
 
@@ -33,7 +33,7 @@ source install/setup.bash
 ```
 ---
 
-🔨 Build the whole workspace
+## 🔨 Build the whole workspace
 
 Standard build for all packages in your ROS 2 workspace.
 
@@ -42,7 +42,7 @@ colcon build
 ```
 ---
 
-🌐 SSH into Puzzlebot
+## 🌐 SSH into Puzzlebot
 
 Connect to your robot over the network. Replace 'puzzlebot' with your robot’s user and '10.42.0.1' with its IP.
 
@@ -54,7 +54,7 @@ ssh puzzlebot@10.42.0.1
 
 ---
 
-🧭 Launch RPLIDAR visualization
+## 🧭 Launch RPLIDAR visualization
 
 Starts the RPLIDAR node and opens RViz for A1 model.
 
@@ -66,7 +66,7 @@ ros2 launch rplidar_ros view_rplidar_a1_launch.py
 
 ---
 
-📷 Launch Jetson camera
+## 📷 Launch Jetson camera
 
 Starts the onboard Jetson camera node for image processing.
 
@@ -78,7 +78,7 @@ ros2 launch puzzlebot_ros camera_jetson.launch.py
 
 ---
 
-🛰️ Launch micro-ROS agent
+## 🛰️ Launch micro-ROS agent
 
 Starts the agent that bridges your microcontroller (e.g., STM32) with ROS 2.
 ```bash
